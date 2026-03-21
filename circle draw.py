@@ -52,7 +52,7 @@ while running:
             green_circle=mycircle(pink,pos,10)
             green_circle.draw()
             pygame.display.update()
-           pygame.display.update()
+            pygame.display.update()
 
 
 pygame.quit()
